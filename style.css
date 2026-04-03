@@ -819,6 +819,11 @@ img {
     display: none;
   }
 
+  .hero__heading {
+    font-size: 1.625rem;
+    line-height: 1.7;
+  }
+
   .contact__inner {
     padding: var(--space-xl) var(--space-md);
   }
